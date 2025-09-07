@@ -1,0 +1,14 @@
+@import "tailwindcss";
+a{
+    text-decoration: none;
+}
+.img{
+    height: 230px;
+    object-fit: contain;
+}
+.aa{
+    min-height: 350px;
+}
+.hide{
+    display: none;
+}
